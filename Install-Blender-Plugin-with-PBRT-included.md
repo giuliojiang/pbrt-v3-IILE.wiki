@@ -1,7 +1,5 @@
 # Auto installer
 
-Tested on Ubuntu 64bit distributions
-
 https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-Blender-Plugin-with-PBRT-included-(auto)
 
 # Manual installation
