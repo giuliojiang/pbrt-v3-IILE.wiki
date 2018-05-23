@@ -15,3 +15,35 @@ https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-Blender-Plugin-with-PB
 ## 3 - PBRTv3 Blender Exporter Plugin only
 
 ## 4 - From source
+
+# Info
+
+## Known issues
+
+* You __must__ save your blend project before rendering. This is due to a bug in the Blender OBJ exporter attempting to update the mouse cursor during rendering.
+* Camera FOV calculations are not precise in the exporter scene. You'll need some experimentation.
+
+## Notes
+
+In Blender, you can set the `PBRT binaries directory`, which should point point to the directory that contains the `pbrt` and `obj2pbrt` executables. The user-set directory overrides any internal variables and included PBRT distributions.
+
+The exporter is also able to use `pbrt` if it is present in the `PATH`.
+
+## Exporter supported features
+
+### General features
+
+* Film resolution and resolution scale
+* Perspective camera
+* UV-mapped image textures
+* Standard 3D mesh
+
+### Materials
+
+* Matte
+* Emission
+
+### Integrators
+
+* Path
+* IILE
