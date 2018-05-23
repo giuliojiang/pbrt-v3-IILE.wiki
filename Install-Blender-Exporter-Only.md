@@ -1,0 +1,7 @@
+Download the latest `pbrtExporter.zip` from https://github.com/giuliojiang/pbrt-v3-IISPT/releases
+
+In Blender, File -> User Preferences -> Add-ons select `Install Add-on from File...` and choose the file you downloaded. Tick the box to enable the exporter.
+
+If `pbrt` and `obj2pbrt` are in your `PATH`, you are good to go.
+
+Otherwise, after selecting the PBRT IILE Renderer from the available rendering engines, you need to set in Render Options panel the path that contains the `pbrt` and `obj2pbrt` executables.
