@@ -6,6 +6,8 @@ There are different ways to obtain PBRTv3-IILE:
 
 ## 1 - Blender plugin with PBRTv3-IILE included
 
+A blender installable package with all PBRT binaries included.
+
 Tested on Ubuntu linux 64bit
 
 https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-Blender-Plugin-with-PBRT-included
@@ -15,6 +17,8 @@ https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-Blender-Plugin-with-PB
 https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-PBRTv3-IILE-only
 
 ## 3 - PBRTv3 Blender Exporter Plugin only
+
+Blender exporter only. Compatible with vanilla PBRT.
 
 https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-Blender-Exporter-Only
 
