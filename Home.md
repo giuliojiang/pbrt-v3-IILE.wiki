@@ -20,6 +20,8 @@ https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-Blender-Exporter-Only
 
 ## 4 - From source
 
+https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Compile-From-Source
+
 # Info
 
 ## Known issues
