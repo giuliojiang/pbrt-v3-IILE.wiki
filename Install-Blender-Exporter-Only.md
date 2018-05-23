@@ -9,3 +9,5 @@ Otherwise, after selecting the PBRT IILE Renderer from the available rendering e
 ![](https://farm1.staticflickr.com/963/41583140604_c69664a82d_o.png)
 
 ![](https://farm1.staticflickr.com/960/27435630947_0b6f7ebdbe_o.png)
+
+The exporter should work with a standard PBRTv3 distribution with its supported integrators. `IILE` integrator and the IILE GUI will only work when used with PBRTv3-IILE.
