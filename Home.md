@@ -14,6 +14,8 @@ https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-Blender-Plugin-with-PB
 
 ## 3 - PBRTv3 Blender Exporter Plugin only
 
+https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-Blender-Exporter-Only
+
 ## 4 - From source
 
 # Info
