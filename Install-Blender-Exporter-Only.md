@@ -1,4 +1,4 @@
-Download the latest `pbrtExporter.zip` from https://github.com/giuliojiang/pbrt-v3-IISPT/releases
+Download the latest `pbrtExporter.zip` from https://github.com/giuliojiang/pbrt-v3-IILE/releases
 
 In Blender, File -> User Preferences -> Add-ons select `Install Add-on from File...` and choose the file you downloaded. Tick the box to enable the exporter.
 
