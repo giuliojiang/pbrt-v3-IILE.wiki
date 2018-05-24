@@ -1,12 +1,12 @@
 # 1 - Install prerequisites
 
-Automatic: https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Auto-dependencies
+Automatic: https://github.com/giuliojiang/pbrt-v3-IILE/wiki/Auto-dependencies
 
-Manual: https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Manual-dependencies
+Manual: https://github.com/giuliojiang/pbrt-v3-IILE/wiki/Manual-dependencies
 
 # 2 - Install the plugin
 
-Download the latest `pbrtExporterWithIile.zip` from [Releases](https://github.com/giuliojiang/pbrt-v3-IISPT/releases).
+Download the latest `pbrtExporterWithIile.zip` from [Releases](https://github.com/giuliojiang/pbrt-v3-IILE/releases).
 
 In Blender, File -> User Preferences -> Add-ons select `Install Add-on from File...` and choose the file you downloaded. Tick the box to enable the exporter.
 
