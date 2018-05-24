@@ -10,21 +10,21 @@ A blender installable package with all PBRT binaries included.
 
 Tested on Ubuntu linux 64bit
 
-https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-Blender-Plugin-with-PBRT-included
+https://github.com/giuliojiang/pbrt-v3-IILE/wiki/Install-Blender-Plugin-with-PBRT-includedd
 
 ## 2 - PBRTv3-IILE only
 
-https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-PBRTv3-IILE-only
+https://github.com/giuliojiang/pbrt-v3-IILE/wiki/Install-PBRTv3-IILE-only
 
 ## 3 - PBRTv3 Blender Exporter Plugin only
 
 Blender exporter only. Compatible with vanilla PBRT.
 
-https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Install-Blender-Exporter-Only
+https://github.com/giuliojiang/pbrt-v3-IILE/wiki/Install-Blender-Exporter-Only
 
 ## 4 - From source
 
-https://github.com/giuliojiang/pbrt-v3-IISPT/wiki/Compile-From-Source
+https://github.com/giuliojiang/pbrt-v3-IILE/wiki/Compile-From-Source
 
 # Info
 
