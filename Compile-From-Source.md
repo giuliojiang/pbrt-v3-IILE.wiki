@@ -11,8 +11,8 @@ You will need:
 Clone the repository
 
 ```
-git clone --recursive https://github.com/giuliojiang/pbrt-v3-IISPT/
-cd pbrt-v3-IISPT
+git clone --recursive https://github.com/giuliojiang/pbrt-v3-IILE/
+cd pbrt-v3-IILE
 ```
 
 ```
