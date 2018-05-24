@@ -28,6 +28,10 @@ https://github.com/giuliojiang/pbrt-v3-IILE/wiki/Compile-From-Source
 
 # Info
 
+## Compatibility
+
+Tested on Ubuntu Linux 18.04 and Blender 2.79.
+
 ## Known issues
 
 * You __must__ save your blend project before rendering. This is due to a bug in the Blender OBJ exporter attempting to update the mouse cursor during rendering.
