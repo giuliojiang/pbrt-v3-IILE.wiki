@@ -10,7 +10,7 @@ A blender installable package with all PBRT binaries included.
 
 Tested on Ubuntu linux 64bit
 
-https://github.com/giuliojiang/pbrt-v3-IILE/wiki/Install-Blender-Plugin-with-PBRT-includedd
+https://github.com/giuliojiang/pbrt-v3-IILE/wiki/Install-Blender-Plugin-with-PBRT-included
 
 ## 2 - PBRTv3-IILE only
 
